@@ -14,7 +14,7 @@ export default async function HomePage({params}:Props) {
         {countries.map((value,index)=> {
             return <>
                 <Summary key={index} index={index} country={value}></Summary>
-                <MyMap countries={[{name: value.name.common,latlng: value.latlng}]}>
+                <MyMap countries={[value]} Name={value.name}>
                 </MyMap>
             </>
         })}
